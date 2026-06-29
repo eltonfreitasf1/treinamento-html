@@ -1,0 +1,28 @@
+body {
+    background-color: rgb(194, 194, 184);
+}
+
+h1 {
+    color: rgb(187, 149, 23);
+    border:5px groove black;
+}
+p {
+     color: rgb(204, 23, 180);
+}
+   .center{
+    text-align: center;
+   } 
+
+   #teste{
+    color: aqua;
+    background: blue;
+   }
+
+   .exemplo-back{
+    height: 300px;
+    background: gray url("../img/girl.jpg") no-repeat center;
+    background-size: cover;
+
+   }
+
+
